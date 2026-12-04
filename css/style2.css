@@ -696,7 +696,7 @@ table.timetable_list td {
 	text-align: center; 
 }
 table.timetable_list td small {
-	font-size: .85rem;
+	font-size: 16px;
 	line-height: 1;
 	white-space: nowrap;
 }
