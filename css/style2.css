@@ -892,6 +892,23 @@ table.timetable_list td small {
 	line-height: 1.7;
 	text-align: left;
 }
+.features-container .link-btn {
+	display: block;
+	width: 300px;
+	margin: 5px auto;
+	padding: 5px 30px 7px;
+	background: var(--main-color);
+	border: 1px solid var(--main-color);
+	border-radius: 10px;
+	color: #fff;
+	text-align: center;
+	text-decoration: none;
+	transition: .3s;
+}
+.features-container .link-btn:hover {
+	background: #fff;
+	color: var(--main-color);
+}
 @media screen and (max-width:767px)  {
 	.bg-photo {
 		background-size: cover;
@@ -2217,13 +2234,8 @@ a.ap {
 .table_03 label {
 	display: inline-block;
 }
-.table_option {
-	margin: 20px auto;
-	padding: 80px 0 0;
-}
-.table_option td {
-	text-align: center;
-}
+
+/* オプションページのページ内リンクボタン */
 .index-menu-op {
 	width: 70%;
 	margin: 2em auto;
@@ -2246,6 +2258,67 @@ a.ap {
 .index-menu-op li a:hover {
 	background :#ddd;
 }
+
+/* オプションページの表 */
+.table_04_wrap {
+	width: 100%;
+	max-height: 85vh;
+	margin: 50px auto 20px;
+	overflow-y: auto;
+	overflow-x: hidden;
+	border: 1px solid #ccc;
+}
+.table_04 {
+	width: 100%;
+	table-layout: fixed;
+	top: 0;
+	margin: 0;
+	background: #fff;
+	color: #555;
+	border-collapse: separate;
+	border-spacing: 0;
+}
+.table_04 td,
+.table_04 th {
+	padding: 10px;
+	word-break: break-all;
+	border-right: 1px solid #ccc;
+	border-bottom: 1px solid #ccc;
+}
+.table_04 th,
+.table_04 td {
+	width: auto;
+	text-align: center;
+}
+.table_04 label {
+	display: inline-block;
+}
+.table_04 .table-title th {
+	position: sticky;
+	top: 0;
+	width: 100%;
+	height: 70px;
+	box-sizing: border-box;
+	background: #ddd;
+	text-align: center;
+	z-index: 3;
+}
+.table_04 .table-heading th {
+	position: sticky;
+	top: 93px;
+	width: auto;
+	background: #f4f4f4;
+	text-align: center;
+	z-index: 2;
+}
+.scroll-hint-message-wrap {
+    position: relative;
+}
+.scroll-hint-message {
+    display: none;
+}
+
+/* 健診のお知らせ欄 */
 .kenshin-info {
 	margin: 2em;
 	padding: 2em;
@@ -2286,6 +2359,387 @@ a.ap {
 		padding: 5px;
 		border-radius: 50px;
 		font-size: 1rem;
+	}
+	.scroll-hint-message {
+		position: absolute;
+        top: 50%;
+        left: 50%;
+        transform: translate(-50%, -50%);
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+		gap: 0;
+        width: 120px;
+		height: 120px;
+        padding: 10px;
+		background: rgba(0, 0, 0, 0.55);
+        border-radius: 8px;
+        box-sizing: border-box;
+        color: #fff;
+        pointer-events: none;
+        transition: opacity 0.3s ease;
+		z-index: 10;
+	}
+	.scroll-hint-icon {
+        position: relative;
+        width: 60px;
+        height: 60px;
+		flex-shrink: 0;
+        color: #fff;
+    }
+    .scroll-hint-icon i {
+        position: absolute;
+        font-size: 20px;
+    }
+    .arrow-up {
+        top: -5%;
+        left: 50%;
+        transform: translateX(-50%);
+    }
+    .arrow-down {
+        bottom: -5%;
+        left: 50%;
+        transform: translateX(-50%);
+    }
+    .arrow-left {
+        left: -5%;
+        top: 50%;
+        transform: translateY(-50%);
+    }
+    .arrow-right {
+        right: -5%;
+        top: 50%;
+        transform: translateY(-50%);
+    }
+    .hand-icon {
+        top: 50%;
+        left: 50%;
+        transform: translate(-50%, -50%);
+        font-size: 30px !important;
+    }
+    .scroll-hint-text {
+		margin-bottom: 10px;
+        font-size: .75rem;
+		line-height: 1;
+        white-space: nowrap;
+		text-align: center;
+    }
+    .scroll-hint.is-hidden .scroll-hint-message {
+        opacity: 0;
+        visibility: hidden;
+    }
+	.table_04_wrap {
+		width: 100%;
+		max-height: 400px;
+	}
+	table_04 .table-title th {
+		height: 85px;
+	}
+	.table_04 .table-heading th {
+		top: 85px;
+	}
+}
+
+/* A～Cコース比較表 */
+.health-table {
+	--color-a: #319e78;
+	--color-b: #27a9b9;
+	--color-c: #258dc5;
+	--color-d: #245b86;
+	width: 100%;
+	min-width: 728px;
+	border-collapse: separate;
+	border-spacing: 0;
+	table-layout: fixed;
+	font-size: 1rem;;
+	color: #333;
+}
+.health-table-wrap {
+	width: 100%;
+	overflow: auto;
+	max-height: 80vh;
+	-webkit-overflow-scrolling: touch;
+}
+.health-table th.item-head,
+.health-table th.item-cell {
+	width: 250px;
+	min-width: 250px;
+}
+.health-table .plan-col,
+.health-table tbody td {
+	width: 92px;
+	min-width: 92px;
+	text-align: center;
+}
+.health-table thead th {
+	position: sticky;
+	top: 0;
+	padding: 0;
+	border: none;
+	background: #F0F7FC;
+	vertical-align: bottom;
+	line-height: 1;
+	z-index: 5;
+}
+.health-table thead tr {
+	height: 102px;
+}
+.health-table th.item-head {
+	position: sticky;
+	top: 0;
+	left: 0;
+	padding: 0;
+	background: #F0F7FC;
+	z-index: 7;
+}
+.health-table thead th.plan-col {
+	position: sticky;
+	padding: 0;
+	top: 0;
+	background: #F0F7FC;
+	z-index: 6;
+}
+.health-table .plan-card {
+	width: 100%;
+	height: 100px;
+	min-height: 100px;
+	box-sizing: border-box;
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+	justify-content: center;
+	margin: 0;
+	padding: 6px 5px;
+	color: #fff;
+	border-radius: 9px 9px 0 0;
+}
+.health-table .plan-card-item {
+	background: #eee;
+	color: #555;
+	border: 1px solid #ccc;
+	border-bottom: none;
+	border-radius: 9px 9px 0 0;
+}
+.health-table .plan-card-item .plan-name {
+	font-size: 1.1rem;
+	font-weight: bold;
+	letter-spacing: .1em;
+}
+.health-table .plan-a .plan-card {
+	background: var(--color-a);
+}
+.health-table .plan-b .plan-card {
+	background: var(--color-b);
+}
+.health-table .plan-c .plan-card {
+	background: var(--color-c);
+}
+.health-table .plan-d .plan-card {
+	background: var(--color-d);
+}
+.health-table .plan-name {
+	font-size: 1rem;
+	font-weight: bold;
+	line-height: 1.1;
+}
+.health-table .plan-sub {
+	font-size: .7rem;
+	margin-top: 4px;
+}
+.health-table .plan-price {
+	display: block;
+	width: 100%;
+	box-sizing: border-box;
+	margin-top: 6px;
+	padding: 5px 2px 6px;
+	background: #fff;
+	border-radius: 3px;
+	color: #333;
+	font-size: .9rem;
+	font-weight: bold;
+	white-space: nowrap;
+}
+.health-table .plan-price small {
+	margin-left: 3px;
+	font-size: .7rem;
+	font-weight: normal;
+}
+
+.health-table tbody th,
+.health-table tbody td {
+	padding: 10px 8px;
+	border-right: 1px solid #ccc;
+	border-bottom: 1px solid #ccc;
+	background: #fff;
+}
+.health-table tbody tr:first-child th,
+.health-table tbody tr:first-child td {
+	border-top: 1px solid #ccc;
+}
+.health-table tbody th:first-child {
+	border-left: 1px solid #ccc;
+}
+.health-table tbody td:last-child {
+	border-right: 1px solid #ccc;
+}
+.health-table tbody th.item-cell {
+	position: sticky;
+	left: 0;
+	padding: 10px;
+	background: #fff;
+	text-align: left;
+	vertical-align: middle;
+	font-weight: normal;
+	line-height: 1.5;
+	z-index: 2;
+}
+.health-table .item-cell span {
+	display: block;
+	font-size: .9rem;
+	color: #777;
+	font-weight: normal;
+}
+
+.health-table .circle {
+	display: inline-block;
+	width: 16px;
+	height: 16px;
+	border-radius: 50%;
+}
+.health-table tbody td:nth-child(2) .circle {
+	background: var(--color-a);
+}
+.health-table tbody td:nth-child(3) .circle {
+	background: var(--color-b);
+}
+.health-table tbody td:nth-child(4) .circle {
+	background: var(--color-c);
+}
+.health-table tbody td:nth-child(5) .circle {
+	background: var(--color-d);
+}
+.health-table .dash {
+	font-size: 2.5rem;
+	line-height: 1;
+	color: #bbb;
+}
+
+.health-table .reserve-row .item-cell,
+.health-table .reserve-row td {
+	padding: 9px 4px;
+	background: #f8f9fa;
+}
+.health-table .reserve-btn {
+	display: inline-block;
+	padding: 5px 25px;
+	background: #fff;
+	border: 1px solid #ccc;
+	border-radius: 100vw;
+	font-size: 1rem;
+	color: #555;
+	text-decoration: none;
+	white-space: nowrap;
+	transition: .3s;
+}
+.health-table .reserve-row td:nth-child(2) .reserve-btn {
+	border-color: var(--color-a);
+	color: var(--color-a);
+}
+.health-table .reserve-row td:nth-child(3) .reserve-btn {
+	border-color: var(--color-b);
+	color: var(--color-b);
+}
+.health-table .reserve-row td:nth-child(4) .reserve-btn {
+	border-color: var(--color-c);
+	color: var(--color-c);
+}
+.health-table .reserve-row td:nth-child(5) .reserve-btn {
+	border-color: var(--color-d);
+	color: var(--color-d);
+}
+.health-table .reserve-row td:nth-child(2) .reserve-btn:hover {
+	background: var(--color-a);
+	color: #fff;
+}
+.health-table .reserve-row td:nth-child(3) .reserve-btn:hover {
+	background: var(--color-b);
+	color: #fff;
+}
+.health-table .reserve-row td:nth-child(4) .reserve-btn:hover {
+	background: var(--color-c);
+	color: #fff;
+}
+.health-table .reserve-row td:nth-child(5) .reserve-btn:hover {
+	background: var(--color-d);
+	color: #fff;
+}
+@media screen and (max-width: 767px) {
+	.health-table {
+		min-width: 590px;
+	}
+	.health-table-wrap {
+		max-height: 70vh;
+		overflow: auto;
+		-webkit-overflow-scrolling: touch;
+	}
+	.health-table thead th {
+		top: 0;
+	}
+	.health-table th.item-head,
+	.health-table th.item-cell {
+		width: 230px;
+		min-width: 230px;
+	}
+	.health-table th.item-head {
+		top: 0;
+		left: 0;
+		z-index: 7;
+	}
+	.health-table tbody th.item-cell {
+		left: 0;
+		z-index: 2;
+	}
+	.health-table thead th.plan-col {
+		top: 0;
+		z-index: 6;
+	}
+	.health-table .plan-col,
+	.health-table tbody td {
+		width: 150px;
+		min-width: 150px;
+	}
+	.health-table .plan-card {
+		height: 90px;
+		min-height: 90px;
+		padding: 6px 3px;
+	}
+	.health-table .plan-name {
+		font-size: 1rem;
+	}
+	.health-table .plan-sub {
+		margin-top: 6px;
+		font-size: .75rem;
+	}
+	.health-table .plan-price {
+		margin-top: 5px;
+		padding: 4px 1px;
+		font-size: .9rem;
+	}
+	.health-table .plan-price small {
+		margin-left: 2px;
+		font-size: .65rem;
+	}
+	.health-table .item-cell {
+		padding: 9px 7px;
+	}
+	.health-table .circle {
+		width: 15px;
+		height: 15px;
+	}
+	.health-table .reserve-btn {
+		padding: 5px 15px;
+		font-size: .8rem;
 	}
 }
 
@@ -2859,6 +3313,10 @@ dl.faq dd::before{
 	.flex {
 		margin: 0 auto;
 		flex-direction: column;
+	}
+	.flex .btn_cnt a {
+		margin-top: 0; 
+		margin-bottom: 0;
 	}
 }
 /* 新規アカウント登録ページ */
