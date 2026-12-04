@@ -131,7 +131,7 @@ const swiper = new Swiper('.swiper', {
 
 //スクロールできますの案内
 document.addEventListener("DOMContentLoaded", function () {
-    const scrollHints = document.querySelectorAll(".scroll-hint");
+    const scrollHints = document.querySelectorAll(".scroll-hint-message-wrap");
     scrollHints.forEach(function (hint) {
         hint.addEventListener("pointerdown", function () {
             hint.classList.add("is-hidden");
