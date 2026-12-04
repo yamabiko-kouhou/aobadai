@@ -129,6 +129,18 @@ const swiper = new Swiper('.swiper', {
 
 
 
+//スクロールできますの案内
+document.addEventListener("DOMContentLoaded", function () {
+    const scrollHints = document.querySelectorAll(".scroll-hint");
+    scrollHints.forEach(function (hint) {
+        hint.addEventListener("pointerdown", function () {
+            hint.classList.add("is-hidden");
+        }, { once: true });
+    });
+});
+
+
+
 // スクロールした時ふわっと出現するエフェクト
 $(function() {
   $(window).scroll(function() {
