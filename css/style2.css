@@ -541,6 +541,9 @@ section.bg {
 .fadeup-anime4.blockIn {
 	animation: fadeUpAnime 1.9s forwards;
 }
+.fadeup-anime5.blockIn {
+	animation: fadeUpAnime 2.2s forwards;
+}
 @keyframes fadeUpAnime {
 	from {
 		opacity: 0;
@@ -2429,9 +2432,10 @@ a.ap {
         opacity: 0;
         visibility: hidden;
     }
+	
 	.table_04_wrap {
 		width: 100%;
-		max-height: 400px;
+		max-height: 500px;
 	}
 	table_04 .table-title th {
 		height: 85px;
@@ -2679,7 +2683,7 @@ a.ap {
 		min-width: 590px;
 	}
 	.health-table-wrap {
-		max-height: 70vh;
+		max-height: 75vh;
 		overflow: auto;
 		-webkit-overflow-scrolling: touch;
 	}
@@ -2688,8 +2692,8 @@ a.ap {
 	}
 	.health-table th.item-head,
 	.health-table th.item-cell {
-		width: 230px;
-		min-width: 230px;
+		width: 190px;
+		min-width: 190px;
 	}
 	.health-table th.item-head {
 		top: 0;
