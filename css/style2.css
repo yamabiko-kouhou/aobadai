@@ -2441,7 +2441,8 @@ a.ap {
 		height: 85px;
 	}
 	.table_04 .table-heading th {
-		top: 90px;
+		position: sticky;
+		top: 120px;
 	}
 }
 
