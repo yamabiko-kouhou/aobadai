@@ -729,7 +729,7 @@ table.timetable_list td small {
 		background-color: #fff;
 	}
 	table.timetable_list td small {
-		font-size: .8rem;
+		font-size: 10px;
 	}
 }
 @media screen and (max-width:767px) {
