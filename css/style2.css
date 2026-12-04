@@ -2437,12 +2437,18 @@ a.ap {
 		width: 100%;
 		max-height: 500px;
 	}
-	table_04 .table-title th {
+	.table_04 td {
+		text-align: left;
+	}
+	.table_04 .table-title th {
 		height: 85px;
 	}
 	.table_04 .table-heading th {
-		position: sticky;
 		top: 120px;
+		text-align: left;
+	}
+	.table_04 tbody {
+		text-align: left;
 	}
 }
 
