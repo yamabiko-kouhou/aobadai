@@ -2428,7 +2428,7 @@ a.ap {
         white-space: nowrap;
 		text-align: center;
     }
-    .scroll-hint.is-hidden .scroll-hint-message {
+    .scroll-hint-message-wrap.is-hidden .scroll-hint-message {
         opacity: 0;
         visibility: hidden;
     }
@@ -2441,7 +2441,7 @@ a.ap {
 		height: 85px;
 	}
 	.table_04 .table-heading th {
-		top: 85px;
+		top: 90px;
 	}
 }
 
@@ -2692,8 +2692,8 @@ a.ap {
 	}
 	.health-table th.item-head,
 	.health-table th.item-cell {
-		width: 190px;
-		min-width: 190px;
+		width: 180px;
+		min-width: 180px;
 	}
 	.health-table th.item-head {
 		top: 0;
@@ -2742,7 +2742,7 @@ a.ap {
 		height: 15px;
 	}
 	.health-table .reserve-btn {
-		padding: 5px 15px;
+		padding: 6px 20px;
 		font-size: .8rem;
 	}
 }
